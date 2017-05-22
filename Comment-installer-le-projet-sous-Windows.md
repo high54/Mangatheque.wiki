@@ -5,7 +5,9 @@ Après avoir téléchargé le projet dans votre espace de travail, ouvrer une fe
 Voici les commandes à faire avant de démarrer l'installation du projet :
 
 `npm install @angular/cli@latest `
+
 `npm install typescript@latest`
+
 `npm install -g ionic cordova`
 
 
